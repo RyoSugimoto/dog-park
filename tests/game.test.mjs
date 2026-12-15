@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {start, act, tick, relocate, parks, breeds} from '../game.js';
+const run=(s,seconds)=>{for(let i=0;i<seconds*60;i++)tick(s,1/60)};
+test('five different dogs and three environments',()=>{assert.equal(Object.keys(breeds).length,5);assert.equal(Object.keys(parks).length,3); for(const key of Object.keys(breeds))assert.equal(start(key).breed,key);});
+test('fetch grabs the ball, carries it back, and counts the return',()=>{const s=start('dach');act(s,'fetch');assert.equal(s.behavior,'fetch');run(s,12);assert.equal(s.fetches,1);assert.equal(s.ball,null);assert.equal(s.behavior,'idle');});
+test('chase switches from running away to following',()=>{const s=start('pom');act(s,'chase');run(s,1);assert.equal(s.chaseLeg,'away');run(s,6);assert.equal(s.chaseLeg,'after');});
+test('pet, food and water approach a target before rewarding care',()=>{for(const action of ['pet','food','water']){const s=start('chi');s.dog.z=-8;act(s,action);assert.equal(s.care,0);run(s,9);assert.equal(s.care,1);assert.equal(s.behavior,'idle');}});
+test('changing parks preserves dog and scores, cancels current props, and puts both inside',()=>{const s=start('corgi');s.care=2;act(s,'fetch');relocate(s,'camp');assert.equal(s.breed,'corgi');assert.equal(s.care,2);assert.equal(s.park,'camp');assert.equal(s.ball,null);assert.equal(s.behavior,'idle');assert(s.player.z<parks.camp.z);});
+test('roam moves independently and player remains inside',()=>{const s=start('toy');const pos=s.dog.z;act(s,'free');run(s,4);assert.notEqual(s.dog.z,pos);tick(s,2,{x:80,z:80});assert(s.player.x<parks.lawn.x);assert(s.player.z<parks.lawn.z);});

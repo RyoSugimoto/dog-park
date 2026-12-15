@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#283d34"><meta name="description" content="小型犬と遊ぶ、のんびり一人称ドッグラン。">
+<title>ひだまりドッグラン</title><link rel="icon" href="./paw.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+</head><body>
+<main id="app" data-mode="choose">
+  <canvas id="view" aria-label="一人称の3Dドッグラン"></canvas>
+  <div id="screenShade"></div>
+  <header><div class="brand"><img src="./paw.svg" alt="" width="29" height="29"><div>ひだまりドッグラン<span>HIDAMARI DOG PARK</span></div></div><button id="chooseAgain" type="button" hidden>犬種を選ぶ</button></header>
+  <section id="choose" class="choose" aria-labelledby="title">
+    <p class="label"><small>きょうのおとも</small></p>
+    <h1 id="title">どの子と遊ぶ？</h1>
+    <p class="lead">ボールを投げたり、なでたり。遊び方は自由です。</p>
+    <div id="breedOptions" role="group" aria-label="犬種"></div>
+    <button id="enter" class="start" type="button">この子と遊ぶ</button>
+  </section>
+  <div id="play" hidden>
+    <div class="dogPanel"><b id="name"></b><span id="breedName"></span><p id="status" role="status">きみを見ています。</p></div>
+    <label id="parkLabel"><span>ドッグラン</span><select id="park" aria-label="ドッグラン"></select></label>
+    <button id="centerDog" type="button" title="犬の方向を見る">⌖ <span>犬を見る</span></button>
+    <div id="aim" aria-hidden="true">+</div>
+    <div id="love" aria-hidden="true"></div>
+    <div id="stick" aria-hidden="true"><i></i><span>移動</span></div>
+    <div id="lookNote">右側をなぞって見回す</div>
+    <div id="actions" role="group" aria-label="犬と遊ぶ"></div>
+    <div class="help"><span class="desktop">WASD / 矢印：移動　ドラッグ：見回す</span><span class="phone">左：移動　右：見回す</span><span id="counts">ボール 0 ・ お世話 0</span></div>
+  </div>
+</main>
+<script type="module" src="./main.js"></script>
+</body></html>
