@@ -1,0 +1,138 @@
+[
+  {
+    "id": "chihuahua",
+    "height": 0.19,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.6,
+      "Run": 0.36666666666666664,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.31508,
+    "runSpeed": 0.92806,
+    "triangles": 13784
+  },
+  {
+    "id": "dachshund",
+    "height": 0.205,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.7,
+      "Run": 0.43333333333333335,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.23136,
+    "runSpeed": 0.67272,
+    "triangles": 12858
+  },
+  {
+    "id": "poodle",
+    "height": 0.273,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.7333333333333333,
+      "Run": 0.43333333333333335,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.37041,
+    "runSpeed": 1.12833,
+    "triangles": 15726
+  },
+  {
+    "id": "pomeranian",
+    "height": 0.225,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.6333333333333333,
+      "Run": 0.4,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.35349,
+    "runSpeed": 1.00744,
+    "triangles": 14952
+  },
+  {
+    "id": "corgi",
+    "height": 0.282,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.7666666666666667,
+      "Run": 0.4666666666666667,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.29058,
+    "runSpeed": 0.85929,
+    "triangles": 13638
+  },
+  {
+    "id": "schnauzer",
+    "height": 0.335,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.8,
+      "Run": 0.4666666666666667,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.41666,
+    "runSpeed": 1.28568,
+    "triangles": 14264
+  },
+  {
+    "id": "frenchie",
+    "height": 0.3,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.8,
+      "Run": 0.5,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.31125,
+    "runSpeed": 0.8964,
+    "triangles": 13718
+  },
+  {
+    "id": "maltese",
+    "height": 0.225,
+    "clips": {
+      "Idle": 4.0,
+      "Walk": 0.6666666666666666,
+      "Run": 0.43333333333333335,
+      "Wag": 2.1,
+      "Bow": 2.533333333333333,
+      "Eat": 3.0,
+      "Drink": 3.2,
+      "Sit": 3.9
+    },
+    "walkSpeed": 0.33581,
+    "runSpeed": 0.92994,
+    "triangles": 13522
+  }
+]
